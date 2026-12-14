@@ -14,7 +14,7 @@ cask "auckland-vpn" do
   end
 
   depends_on formula: "openconnect"
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Auckland VPN.app"
 
