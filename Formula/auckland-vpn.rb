@@ -1,8 +1,8 @@
 class AucklandVpn < Formula
   desc "Reliable University of Auckland FortiNet VPN CLI wrapper with auto-TOTP"
   homepage "https://github.com/JavaGT/auckland-vpn"
-  url "https://github.com/JavaGT/auckland-vpn/archive/refs/tags/menubar-v1.0.4.tar.gz"
-  sha256 "f0bca5c23abc59b11566531e14b19ab9a309bff320e1a6f2ba9608be86a2d83d"
+  url "https://github.com/JavaGT/auckland-vpn/archive/refs/tags/menubar-v1.0.5.tar.gz"
+  sha256 "9e49d5a3fa646ababf227b99f69ec390d8584c873bc2dd5955bd1a8f0a944734"
   license "MIT"
 
   livecheck do
