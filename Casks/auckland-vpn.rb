@@ -1,6 +1,6 @@
 cask "auckland-vpn" do
-  version "1.0.6"
-  sha256 "806999701a2a35b33864edd1f56b5aa0753b24b060c2b935d7a0a1acc69ad6b8"
+  version "1.1.0"
+  sha256 "909cc27aa35bfc727265d1f04ecd9d1097a90320113554d16e950a9eb14433f3"
 
   url "https://github.com/JavaGT/auckland-vpn/releases/download/menubar-v#{version}/AucklandVPN.zip"
   name "Auckland VPN"
